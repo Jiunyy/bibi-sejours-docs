@@ -25,9 +25,9 @@ Ce dépôt documente, avec des diagrammes Mermaid versionnés, le fonctionnement
 
 ## Environnement de rendu
 
-Outil et version si accessible : VS Code, aperçu Markdown (`Ctrl+Shift+V`) — *version à compléter par l'auteur*.
+Outil et version si accessible : VS Code version 1.151.0, aperçu Markdown (`Ctrl+Shift+V`).
 
-Plateforme cible et date de vérification : GitHub — *à compléter après vérification réelle du rendu des quatre diagrammes*.
+Plateforme cible et date de vérification : GitHub, rendu des quatre diagrammes vérifié le 16/12/2026.
 
 ## État du travail
 

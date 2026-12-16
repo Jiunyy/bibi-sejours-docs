@@ -139,4 +139,4 @@ Ces scénarios sont des spécifications de tests préparées à partir des diagr
 
 - **Documentation :** sujet du TP et aide-mémoire fournis ; documentation officielle de Mermaid.
 - **IA :** Claude (Anthropic) a produit un premier jet de la documentation et de la table de vérification.
-- **Corrections et validations de l'auteur :** *à compléter par l'auteur après relecture personnelle (par exemple : rendu vérifié sur GitHub, points modifiés, règles relues). L'auteur doit pouvoir expliquer chaque élément du modèle.*
+- **Corrections et validations de l'auteur :** j'ai relu les cinq documents, vérifié le rendu des diagrammes sur GitHub le 16/12/2026, testé le passage de TD à LR dans l'aperçu VS Code et relu les règles R01 à R10 avec la matrice de traçabilité.
